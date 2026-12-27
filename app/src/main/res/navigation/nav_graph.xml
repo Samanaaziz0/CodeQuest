@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/homeFragment">
+    <fragment android:id="@+id/homeFragment" android:name="com.codequest.app.ui.home.HomeFragment" android:label="Home" />
+    <fragment android:id="@+id/learnFragment" android:name="com.codequest.app.ui.learn.LearnFragment" android:label="Learn" />
+    <fragment android:id="@+id/practiceFragment" android:name="com.codequest.app.ui.practice.PracticeFragment" android:label="Practice" />
+    <fragment android:id="@+id/progressFragment" android:name="com.codequest.app.ui.progress.ProgressFragment" android:label="Progress" />
+    <fragment android:id="@+id/profileFragment" android:name="com.codequest.app.ui.profile.ProfileFragment" android:label="Profile" />
+    <fragment android:id="@+id/lessonFragment" android:name="com.codequest.app.ui.lessons.LessonFragment" android:label="Lesson" />
+    <fragment android:id="@+id/quizFragment" android:name="com.codequest.app.ui.quiz.QuizFragment" android:label="Quiz" />
+    <fragment android:id="@+id/achievementsFragment" android:name="com.codequest.app.ui.achievements.AchievementsFragment" android:label="Achievements" />
+    <fragment android:id="@+id/leaderboardFragment" android:name="com.codequest.app.ui.leaderboard.LeaderboardFragment" android:label="Leaderboard" />
+    <fragment android:id="@+id/settingsFragment" android:name="com.codequest.app.ui.settings.SettingsFragment" android:label="Settings" />
+</navigation>

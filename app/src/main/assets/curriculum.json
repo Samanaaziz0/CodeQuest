@@ -1,0 +1,1201 @@
+{
+ "lessons": [
+  {
+   "id": 101,
+   "language": "python",
+   "order": 1,
+   "title": "Hello, Python",
+   "objectives": [
+    "Print text to the screen",
+    "Understand what a program is",
+    "Write comments"
+   ],
+   "explanation": "A program is a list of instructions the computer follows from top to bottom. Python is known for its readable syntax. The print() function displays text or values in the console. Text must be wrapped in quotes, and comments start with #.",
+   "syntax": "print(\"Hello, World!\")  # a comment",
+   "practical": "print(\"Welcome to CodeQuest\")\nprint(2026)",
+   "note": "Python is case-sensitive: Print() is not the same as print().",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which function displays output in Python?",
+     "code": "",
+     "options": [
+      "echo()",
+      "print()",
+      "display()",
+      "console.log()"
+     ],
+     "answer": "print()",
+     "explanation": "print() writes values to the console in Python."
+    },
+    {
+     "type": "OUTPUT",
+     "prompt": "What does this program print?",
+     "code": "print(\"Code\" + \"Quest\")",
+     "options": [],
+     "answer": "CodeQuest",
+     "explanation": "The + operator joins two strings together without adding a space."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Complete the code so it prints Hello.",
+     "code": "____(\"Hello\")",
+     "options": [],
+     "answer": "print",
+     "explanation": "print is the built-in function used to display output."
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "language": "python",
+   "order": 2,
+   "title": "Variables and Data Types",
+   "objectives": [
+    "Create variables with =",
+    "Know int, float, str and bool",
+    "Convert between types"
+   ],
+   "explanation": "A variable is a named container for a value. In Python you create one by assigning with =. You do not declare a type; Python infers it. Common types are int (whole numbers), float (decimals), str (text) and bool (True/False). Use int(), float() and str() to convert values.",
+   "syntax": "name = \"Ava\"\nage = 12\nprice = 9.99\nis_ready = True",
+   "practical": "score = 10\nscore = score + 5\nprint(score)",
+   "note": "Variable names cannot start with a digit or contain spaces. Use snake_case.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which value is a float?",
+     "code": "",
+     "options": [
+      "42",
+      "3.14",
+      "\"7\"",
+      "True"
+     ],
+     "answer": "3.14",
+     "explanation": "A float has a decimal point."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "What is wrong with this code?",
+     "code": "2nd_place = \"Bob\"\nprint(2nd_place)",
+     "options": [
+      "Variable names cannot start with a digit",
+      "print needs two arguments",
+      "Strings need single quotes",
+      "Nothing is wrong"
+     ],
+     "answer": "Variable names cannot start with a digit",
+     "explanation": "Identifiers must begin with a letter or underscore."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Convert the text to a whole number.",
+     "code": "age = ____(\"12\")\nprint(age + 1)",
+     "options": [],
+     "answer": "int",
+     "explanation": "int() converts the string \"12\" to the number 12, so the program prints 13."
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "language": "python",
+   "order": 3,
+   "title": "Operators",
+   "objectives": [
+    "Use arithmetic operators",
+    "Understand // and %",
+    "Tell = from =="
+   ],
+   "explanation": "Operators perform actions on values. Arithmetic: + - * / (true division), // (floor division), % (remainder) and ** (power). Comparison operators (==, !=, <, >, <=, >=) produce a bool. Logical operators are and, or, not.",
+   "syntax": "total = 7 + 3 * 2\nremainder = 17 % 5\npower = 2 ** 3",
+   "practical": "a = 17\nprint(a // 5)\nprint(a % 5)",
+   "note": "= assigns a value; == compares two values.",
+   "questions": [
+    {
+     "type": "OUTPUT",
+     "prompt": "What does this print?",
+     "code": "print(7 // 2)",
+     "options": [],
+     "answer": "3",
+     "explanation": "// is floor division: 7 divided by 2 is 3.5, rounded down to 3."
+    },
+    {
+     "type": "MCQ",
+     "prompt": "What is 2 ** 3?",
+     "code": "",
+     "options": [
+      "6",
+      "8",
+      "9",
+      "5"
+     ],
+     "answer": "8",
+     "explanation": "** is the power operator: 2 x 2 x 2 = 8."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Fill in the operator that gives the remainder so the output is 1.",
+     "code": "print(10 ____ 3)",
+     "options": [],
+     "answer": "%",
+     "explanation": "10 divided by 3 is 3 remainder 1."
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "language": "python",
+   "order": 4,
+   "title": "Conditional Statements",
+   "objectives": [
+    "Use if / elif / else",
+    "Understand indentation",
+    "Combine conditions"
+   ],
+   "explanation": "if runs a block only when its condition is True. elif adds more conditions and else is the fallback. Python marks blocks with a colon and 4-space indentation.",
+   "syntax": "if score >= 90:\n    print(\"A\")\nelif score >= 80:\n    print(\"B\")\nelse:\n    print(\"Keep going\")",
+   "practical": "age = 16\nif age >= 18:\n    print(\"Adult\")\nelse:\n    print(\"Minor\")",
+   "note": "Indentation is part of Python's syntax, not just style.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which keyword handles 'otherwise'?",
+     "code": "",
+     "options": [
+      "otherwise",
+      "else",
+      "elseif",
+      "default"
+     ],
+     "answer": "else",
+     "explanation": "else runs when no earlier condition matched."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Arrange the lines to form a valid if statement.",
+     "code": "",
+     "options": [
+      "x = 5",
+      "if x > 3:",
+      "    print(\"big\")"
+     ],
+     "answer": "",
+     "explanation": "Define x, then test it, then indent the body under the if."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "Find the problem.",
+     "code": "x = 5\nif x == 5\n    print(\"five\")",
+     "options": [
+      "Missing colon after the condition",
+      "Should use = instead of ==",
+      "print is misspelled",
+      "x must be a string"
+     ],
+     "answer": "Missing colon after the condition",
+     "explanation": "Every if line must end with a colon."
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "language": "python",
+   "order": 5,
+   "title": "Loops",
+   "objectives": [
+    "Repeat code with for",
+    "Use range()",
+    "Avoid infinite while loops"
+   ],
+   "explanation": "A for loop repeats code for each item in a sequence. range(n) produces 0 up to n-1. A while loop repeats while its condition stays True, so make sure something inside the loop changes the condition.",
+   "syntax": "for i in range(3):\n    print(i)\n\ncount = 0\nwhile count < 3:\n    count += 1",
+   "practical": "total = 0\nfor n in range(1, 4):\n    total += n\nprint(total)",
+   "note": "range(5) gives 0,1,2,3,4 - the end value is excluded.",
+   "questions": [
+    {
+     "type": "OUTPUT",
+     "prompt": "What does this print?",
+     "code": "total = 0\nfor n in range(1, 4):\n    total += n\nprint(total)",
+     "options": [],
+     "answer": "6",
+     "explanation": "1 + 2 + 3 = 6."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Arrange the code so it prints 0,1,2 and then done.",
+     "code": "",
+     "options": [
+      "for i in range(3):",
+      "    print(i)",
+      "print(\"done\")"
+     ],
+     "answer": "",
+     "explanation": "The loop body is indented; the final print runs after the loop."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Complete the loop.",
+     "code": "for i in ____(3):\n    print(i)",
+     "options": [],
+     "answer": "range",
+     "explanation": "range(3) generates 0, 1, 2."
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "language": "python",
+   "order": 6,
+   "title": "Functions",
+   "objectives": [
+    "Define functions with def",
+    "Use parameters and return",
+    "Call functions"
+   ],
+   "explanation": "A function is a reusable block of code defined with def. It can take parameters and send a result back with return. Call it by writing its name followed by parentheses.",
+   "syntax": "def greet(name):\n    return \"Hi \" + name\n\nprint(greet(\"Ava\"))",
+   "practical": "def square(n):\n    return n * n\n\nprint(square(4))",
+   "note": "return ends the function and hands back a value; print only displays it.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which keyword defines a function?",
+     "code": "",
+     "options": [
+      "func",
+      "def",
+      "function",
+      "fun"
+     ],
+     "answer": "def",
+     "explanation": "Python functions start with def."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "What is wrong?",
+     "code": "def add(a, b):\nreturn a + b",
+     "options": [
+      "The function body is not indented",
+      "add is a reserved word",
+      "Missing semicolon",
+      "Parameters need types"
+     ],
+     "answer": "The function body is not indented",
+     "explanation": "The body of a function must be indented."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Arrange to define double() and print double(4).",
+     "code": "",
+     "options": [
+      "def double(n):",
+      "    return n * 2",
+      "print(double(4))"
+     ],
+     "answer": "",
+     "explanation": "Define first, then call."
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "language": "java",
+   "order": 1,
+   "title": "Hello, Java",
+   "objectives": [
+    "Understand classes and main",
+    "Print with System.out",
+    "End statements with semicolons"
+   ],
+   "explanation": "Java programs live inside classes. Execution starts at the main method. System.out.println prints a line of text. Every statement ends with a semicolon and blocks use curly braces.",
+   "syntax": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}",
+   "practical": "System.out.println(\"Welcome\");\nSystem.out.print(\"No newline\");",
+   "note": "Java is case-sensitive: system.out is invalid, it must be System.out.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Where does Java execution begin?",
+     "code": "",
+     "options": [
+      "The first class",
+      "The main method",
+      "The constructor",
+      "The package statement"
+     ],
+     "answer": "The main method",
+     "explanation": "The JVM calls public static void main(String[] args)."
+    },
+    {
+     "type": "OUTPUT",
+     "prompt": "Predict the output.",
+     "code": "int x = 5;\nint y = 10;\nSystem.out.println(x + y);",
+     "options": [],
+     "answer": "15",
+     "explanation": "x + y adds two ints: 5 + 10 = 15."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Print Hi and move to a new line.",
+     "code": "System.out.____(\"Hi\");",
+     "options": [],
+     "answer": "println",
+     "explanation": "println prints text followed by a line break."
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "language": "java",
+   "order": 2,
+   "title": "Variables and Data Types",
+   "objectives": [
+    "Declare typed variables",
+    "Know int, double, boolean, char, String",
+    "Avoid type mismatches"
+   ],
+   "explanation": "Java is statically typed: you must declare a variable's type. Primitive types include int, double, boolean and char. String is a class for text and uses double quotes; char uses single quotes.",
+   "syntax": "int age = 12;\ndouble price = 9.99;\nboolean ready = true;\nchar grade = 'A';\nString name = \"Ava\";",
+   "practical": "int lives = 3;\nlives = lives - 1;\nSystem.out.println(lives);",
+   "note": "int cannot store decimals; use double.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which type stores true or false?",
+     "code": "",
+     "options": [
+      "int",
+      "boolean",
+      "String",
+      "char"
+     ],
+     "answer": "boolean",
+     "explanation": "boolean holds true or false."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "Find the problem.",
+     "code": "int count = \"five\";",
+     "options": [
+      "A String cannot be assigned to an int",
+      "Missing semicolon",
+      "int must be capitalized",
+      "count is reserved"
+     ],
+     "answer": "A String cannot be assigned to an int",
+     "explanation": "The types do not match."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Declare a text variable.",
+     "code": "____ name = \"Ava\";",
+     "options": [],
+     "answer": "String",
+     "explanation": "Text values use the String class."
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "language": "java",
+   "order": 3,
+   "title": "Operators",
+   "objectives": [
+    "Use arithmetic operators",
+    "Understand integer division",
+    "Compare values"
+   ],
+   "explanation": "Arithmetic operators are + - * / and %. Integer division drops the decimal part: 7 / 2 is 3. Comparison operators return boolean. Logical operators are && (and), || (or) and ! (not). ++ and -- add or subtract one.",
+   "syntax": "int a = 7 / 2;   // 3\nint r = 7 % 2;   // 1\nboolean ok = a > 2 && r == 1;",
+   "practical": "int x = 10;\nx++;\nSystem.out.println(x);",
+   "note": "Use == for numbers but .equals() to compare String contents.",
+   "questions": [
+    {
+     "type": "OUTPUT",
+     "prompt": "What is printed?",
+     "code": "System.out.println(7 / 2);",
+     "options": [],
+     "answer": "3",
+     "explanation": "Both operands are int, so the result is the int 3."
+    },
+    {
+     "type": "MCQ",
+     "prompt": "How do you compare the contents of two Strings?",
+     "code": "",
+     "options": [
+      "a == b",
+      "a.equals(b)",
+      "a = b",
+      "a.compare(b)"
+     ],
+     "answer": "a.equals(b)",
+     "explanation": "== compares references; equals compares text."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Increase x by one so the output is 5.",
+     "code": "int x = 4;\nx____;\nSystem.out.println(x);",
+     "options": [],
+     "answer": "++",
+     "explanation": "x++ increments x by 1."
+    }
+   ]
+  },
+  {
+   "id": 204,
+   "language": "java",
+   "order": 4,
+   "title": "Conditional Statements",
+   "objectives": [
+    "Write if / else if / else",
+    "Use boolean conditions",
+    "Avoid = vs == mistakes"
+   ],
+   "explanation": "if / else if / else choose a path. The condition must be boolean and wrapped in parentheses. switch handles many fixed values. Use braces to group statements.",
+   "syntax": "if (score >= 90) {\n    System.out.println(\"A\");\n} else if (score >= 80) {\n    System.out.println(\"B\");\n} else {\n    System.out.println(\"Keep going\");\n}",
+   "practical": "int age = 20;\nif (age >= 18) {\n    System.out.println(\"Adult\");\n}",
+   "note": "if (x = 5) is a compile error; use ==.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which condition is valid Java?",
+     "code": "",
+     "options": [
+      "if (x = 5)",
+      "if (x == 5)",
+      "if x == 5",
+      "if [x == 5]"
+     ],
+     "answer": "if (x == 5)",
+     "explanation": "Conditions need parentheses and a boolean expression."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Build a valid if statement.",
+     "code": "",
+     "options": [
+      "int x = 5;",
+      "if (x > 3) {",
+      "    System.out.println(\"big\");",
+      "}"
+     ],
+     "answer": "",
+     "explanation": "Declare, test, body, close brace."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "What is wrong?",
+     "code": "int x = 5;\nif (x > 3)\n    System.out.println(\"big\")",
+     "options": [
+      "Missing semicolon after println",
+      "Missing class",
+      "x must be double",
+      "if needs else"
+     ],
+     "answer": "Missing semicolon after println",
+     "explanation": "Each statement must end with ;."
+    }
+   ]
+  },
+  {
+   "id": 205,
+   "language": "java",
+   "order": 5,
+   "title": "Loops",
+   "objectives": [
+    "Use for and while",
+    "Know break and continue",
+    "Avoid off-by-one errors"
+   ],
+   "explanation": "for loops are ideal when you know the count: initialization; condition; update. while loops repeat while a condition is true. do-while runs at least once. break exits a loop and continue skips to the next iteration.",
+   "syntax": "for (int i = 0; i < 3; i++) {\n    System.out.println(i);\n}\n\nint n = 0;\nwhile (n < 3) {\n    n++;\n}",
+   "practical": "int sum = 0;\nfor (int i = 1; i <= 3; i++) {\n    sum += i;\n}\nSystem.out.println(sum);",
+   "note": "i < 3 starting at 0 runs exactly 3 times.",
+   "questions": [
+    {
+     "type": "OUTPUT",
+     "prompt": "What is printed?",
+     "code": "int sum = 0;\nfor (int i = 1; i <= 3; i++) {\n    sum += i;\n}\nSystem.out.println(sum);",
+     "options": [],
+     "answer": "6",
+     "explanation": "1 + 2 + 3 = 6."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Arrange a for loop that prints 0,1,2.",
+     "code": "",
+     "options": [
+      "for (int i = 0; i < 3; i++) {",
+      "    System.out.println(i);",
+      "}"
+     ],
+     "answer": "",
+     "explanation": "Header, body, closing brace."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Make the loop run while i is less than 5.",
+     "code": "for (int i = 0; i ____ 5; i++) {",
+     "options": [],
+     "answer": "<",
+     "explanation": "The condition i < 5 is true for 0..4."
+    }
+   ]
+  },
+  {
+   "id": 206,
+   "language": "java",
+   "order": 6,
+   "title": "Methods",
+   "objectives": [
+    "Declare methods",
+    "Return values",
+    "Understand void"
+   ],
+   "explanation": "Methods group reusable code. Declare a return type, a name and parameters. void means nothing is returned. A non-void method must return a value on every path. static methods belong to the class.",
+   "syntax": "static int add(int a, int b) {\n    return a + b;\n}\n\nint result = add(2, 3);",
+   "practical": "static int square(int n) {\n    return n * n;\n}",
+   "note": "A method with a non-void return type must return a value on every path.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "What does a void method return?",
+     "code": "",
+     "options": [
+      "0",
+      "null",
+      "Nothing",
+      "An empty String"
+     ],
+     "answer": "Nothing",
+     "explanation": "void means no value is returned."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "What is wrong?",
+     "code": "static int add(int a, int b) {\n    int sum = a + b;\n}",
+     "options": [
+      "The method never returns an int",
+      "add is not allowed",
+      "Parameters need defaults",
+      "static must be removed"
+     ],
+     "answer": "The method never returns an int",
+     "explanation": "Add return sum; before the closing brace."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Arrange the method.",
+     "code": "",
+     "options": [
+      "static int twice(int n) {",
+      "    return n * 2;",
+      "}"
+     ],
+     "answer": "",
+     "explanation": "Signature, body, closing brace."
+    }
+   ]
+  },
+  {
+   "id": 301,
+   "language": "cpp",
+   "order": 1,
+   "title": "Hello, C++",
+   "objectives": [
+    "Include headers",
+    "Write main()",
+    "Print with std::cout"
+   ],
+   "explanation": "C++ programs start at main(). #include <iostream> gives access to std::cout, which prints to the console with the << operator. std::endl ends a line. Statements end with semicolons.",
+   "syntax": "#include <iostream>\n\nint main() {\n    std::cout << \"Hello, World!\" << std::endl;\n    return 0;\n}",
+   "practical": "std::cout << \"Score: \" << 10 << std::endl;",
+   "note": "Forgetting #include <iostream> causes a 'cout was not declared' error.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which header provides std::cout?",
+     "code": "",
+     "options": [
+      "<stdio.h>",
+      "<iostream>",
+      "<string>",
+      "<cmath>"
+     ],
+     "answer": "<iostream>",
+     "explanation": "iostream declares the standard input/output streams."
+    },
+    {
+     "type": "OUTPUT",
+     "prompt": "What is printed?",
+     "code": "std::cout << 2 + 3;",
+     "options": [],
+     "answer": "5",
+     "explanation": "+ binds tighter than <<, so 2 + 3 = 5 is printed."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Complete the output statement.",
+     "code": "std::____ << \"Hi\";",
+     "options": [],
+     "answer": "cout",
+     "explanation": "std::cout is the standard output stream."
+    }
+   ]
+  },
+  {
+   "id": 302,
+   "language": "cpp",
+   "order": 2,
+   "title": "Variables and Data Types",
+   "objectives": [
+    "Declare typed variables",
+    "Use const",
+    "Know common types"
+   ],
+   "explanation": "C++ is statically typed. Common types: int, double, bool, char and std::string (from <string>). Declare with a type, then assign. Use const for values that must not change.",
+   "syntax": "int age = 12;\ndouble price = 9.99;\nbool ready = true;\nchar grade = 'A';\nstd::string name = \"Ava\";",
+   "practical": "const int MAX_LIVES = 3;\nint lives = MAX_LIVES - 1;",
+   "note": "Uninitialized local variables hold garbage values - always initialize.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which keyword makes a variable unchangeable?",
+     "code": "",
+     "options": [
+      "static",
+      "const",
+      "final",
+      "fixed"
+     ],
+     "answer": "const",
+     "explanation": "const prevents modification after initialization."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "Find the problem.",
+     "code": "int x = 5\nstd::cout << x;",
+     "options": [
+      "Missing semicolon after 5",
+      "cout needs endl",
+      "int must be uppercase",
+      "x must be double"
+     ],
+     "answer": "Missing semicolon after 5",
+     "explanation": "Statements end with ;."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Declare a decimal variable.",
+     "code": "____ price = 9.99;",
+     "options": [],
+     "answer": "double",
+     "explanation": "double stores floating-point numbers."
+    }
+   ]
+  },
+  {
+   "id": 303,
+   "language": "cpp",
+   "order": 3,
+   "title": "Operators",
+   "objectives": [
+    "Use arithmetic operators",
+    "Understand integer division",
+    "Use compound assignment"
+   ],
+   "explanation": "Arithmetic: + - * / %. Dividing two ints gives an int (7 / 2 is 3). Use a double operand for decimals. Compound assignment such as += changes a variable in place. Logical operators are && || !.",
+   "syntax": "int a = 7 / 2;      // 3\ndouble b = 7 / 2.0; // 3.5\nint r = 7 % 2;      // 1",
+   "practical": "int x = 9;\nx += 3;\nstd::cout << x;",
+   "note": "% only works with integers.",
+   "questions": [
+    {
+     "type": "OUTPUT",
+     "prompt": "What is printed?",
+     "code": "std::cout << 7 / 2;",
+     "options": [],
+     "answer": "3",
+     "explanation": "Integer division truncates the decimal part."
+    },
+    {
+     "type": "MCQ",
+     "prompt": "What is 7 / 2.0?",
+     "code": "",
+     "options": [
+      "3",
+      "3.5",
+      "4",
+      "Error"
+     ],
+     "answer": "3.5",
+     "explanation": "One operand is double so the result is 3.5."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Add 5 to x so the output is 15.",
+     "code": "int x = 10;\nx ____ 5;\nstd::cout << x;",
+     "options": [],
+     "answer": "+=",
+     "explanation": "x += 5 means x = x + 5."
+    }
+   ]
+  },
+  {
+   "id": 304,
+   "language": "cpp",
+   "order": 4,
+   "title": "Conditional Statements",
+   "objectives": [
+    "Write if / else",
+    "Know truthy values",
+    "Recognise switch fall-through"
+   ],
+   "explanation": "if, else if and else select code paths. Conditions go in parentheses. Non-zero numbers count as true. switch compares one value against many cases - remember break or execution falls through.",
+   "syntax": "if (score >= 90) {\n    std::cout << \"A\";\n} else if (score >= 80) {\n    std::cout << \"B\";\n} else {\n    std::cout << \"Keep going\";\n}",
+   "practical": "int n = 4;\nif (n % 2 == 0) {\n    std::cout << \"even\";\n}",
+   "note": "A missing break in a switch case causes fall-through.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "What does if (0) do?",
+     "code": "",
+     "options": [
+      "Runs the block",
+      "Skips the block",
+      "Compile error",
+      "Runs only the else"
+     ],
+     "answer": "Skips the block",
+     "explanation": "0 is false in a condition."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Build a valid if statement.",
+     "code": "",
+     "options": [
+      "int x = 5;",
+      "if (x > 3) {",
+      "    std::cout << \"big\";",
+      "}"
+     ],
+     "answer": "",
+     "explanation": "Declare, test, body, close."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "What is wrong?",
+     "code": "int x = 5;\nif (x > 3) {\n    std::cout << \"big\";",
+     "options": [
+      "The closing brace is missing",
+      "cout must be lowercase",
+      "x must be const",
+      "if needs a colon"
+     ],
+     "answer": "The closing brace is missing",
+     "explanation": "Every { needs a matching }."
+    }
+   ]
+  },
+  {
+   "id": 305,
+   "language": "cpp",
+   "order": 5,
+   "title": "Loops",
+   "objectives": [
+    "Use for and while",
+    "Accumulate totals",
+    "Avoid infinite loops"
+   ],
+   "explanation": "for loops repeat a counted number of times; while loops repeat while a condition holds. Range-based for loops iterate containers. break and continue control the flow.",
+   "syntax": "for (int i = 0; i < 3; i++) {\n    std::cout << i;\n}",
+   "practical": "int sum = 0;\nfor (int i = 1; i <= 4; i++) {\n    sum += i;\n}\nstd::cout << sum;",
+   "note": "An infinite loop happens when the condition never becomes false.",
+   "questions": [
+    {
+     "type": "OUTPUT",
+     "prompt": "What is printed?",
+     "code": "int sum = 0;\nfor (int i = 1; i <= 4; i++) {\n    sum += i;\n}\nstd::cout << sum;",
+     "options": [],
+     "answer": "10",
+     "explanation": "1 + 2 + 3 + 4 = 10."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Arrange a while loop that counts to 3.",
+     "code": "",
+     "options": [
+      "int i = 0;",
+      "while (i < 3) {",
+      "    i++;",
+      "}"
+     ],
+     "answer": "",
+     "explanation": "Initialize, loop header, update, close."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Complete the update step.",
+     "code": "for (int i = 0; i < 5; ____) {",
+     "options": [],
+     "answer": "i++~++i~i += 1",
+     "explanation": "i++ increments i after each iteration."
+    }
+   ]
+  },
+  {
+   "id": 306,
+   "language": "cpp",
+   "order": 6,
+   "title": "Functions",
+   "objectives": [
+    "Declare functions",
+    "Return values",
+    "Pass by reference"
+   ],
+   "explanation": "Functions are declared with a return type, a name and parameters. Declare or define a function before using it. Pass by value copies the argument; pass by reference (int& x) lets the function change the original.",
+   "syntax": "int add(int a, int b) {\n    return a + b;\n}\n\nint main() {\n    std::cout << add(2, 3);\n}",
+   "practical": "void addOne(int& n) {\n    n++;\n}",
+   "note": "main() must return int.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "What does int& n mean in a parameter list?",
+     "code": "",
+     "options": [
+      "A pointer to n",
+      "A reference to the caller's variable",
+      "A copy of n",
+      "An array"
+     ],
+     "answer": "A reference to the caller's variable",
+     "explanation": "& makes n an alias of the argument."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "What is wrong?",
+     "code": "int add(int a, int b) {\n    a + b;\n}",
+     "options": [
+      "No return statement",
+      "add is reserved",
+      "Missing semicolon",
+      "Parameters need const"
+     ],
+     "answer": "No return statement",
+     "explanation": "The computed value is discarded; use return a + b;"
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Arrange the function.",
+     "code": "",
+     "options": [
+      "int twice(int n) {",
+      "    return n * 2;",
+      "}"
+     ],
+     "answer": "",
+     "explanation": "Signature, body, close."
+    }
+   ]
+  },
+  {
+   "id": 401,
+   "language": "javascript",
+   "order": 1,
+   "title": "Hello, JavaScript",
+   "objectives": [
+    "Print with console.log",
+    "Write comments",
+    "Know where JS runs"
+   ],
+   "explanation": "JavaScript runs in browsers and on servers (Node.js). console.log() prints values to the console. Statements may end with semicolons. Comments use // or /* */.",
+   "syntax": "console.log(\"Hello, World!\"); // a comment",
+   "practical": "console.log(\"Welcome\");\nconsole.log(2 + 3);",
+   "note": "JavaScript is case-sensitive: Console.log fails.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which prints to the console?",
+     "code": "",
+     "options": [
+      "print()",
+      "console.log()",
+      "System.out.println()",
+      "echo()"
+     ],
+     "answer": "console.log()",
+     "explanation": "console.log writes to the JavaScript console."
+    },
+    {
+     "type": "OUTPUT",
+     "prompt": "What is printed?",
+     "code": "console.log(\"Code\" + \"Quest\");",
+     "options": [],
+     "answer": "CodeQuest",
+     "explanation": "+ concatenates strings."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Complete the statement.",
+     "code": "console.____(\"Hi\");",
+     "options": [],
+     "answer": "log",
+     "explanation": "console.log prints a value."
+    }
+   ]
+  },
+  {
+   "id": 402,
+   "language": "javascript",
+   "order": 2,
+   "title": "Variables and Data Types",
+   "objectives": [
+    "Use let and const",
+    "Know primitive types",
+    "Avoid var"
+   ],
+   "explanation": "Declare variables with let (can change) or const (cannot be reassigned). Avoid var in modern code. Types are dynamic: number, string, boolean, null, undefined and object. typeof shows a value's type.",
+   "syntax": "let score = 0;\nconst name = \"Ava\";\nlet ready = true;",
+   "practical": "let lives = 3;\nlives = lives - 1;\nconsole.log(lives);",
+   "note": "Reassigning a const variable throws a TypeError.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which keyword declares a constant?",
+     "code": "",
+     "options": [
+      "let",
+      "var",
+      "const",
+      "final"
+     ],
+     "answer": "const",
+     "explanation": "const creates a binding that cannot be reassigned."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "What is wrong?",
+     "code": "const x = 1;\nx = 2;",
+     "options": [
+      "A const cannot be reassigned",
+      "x must be a string",
+      "Missing let",
+      "Semicolons are required"
+     ],
+     "answer": "A const cannot be reassigned",
+     "explanation": "Use let if the value must change."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Declare a variable that can be reassigned.",
+     "code": "____ count = 0;\ncount = 1;",
+     "options": [],
+     "answer": "let",
+     "explanation": "let allows reassignment."
+    }
+   ]
+  },
+  {
+   "id": 403,
+   "language": "javascript",
+   "order": 3,
+   "title": "Operators",
+   "objectives": [
+    "Use arithmetic operators",
+    "Prefer ===",
+    "Understand string concatenation"
+   ],
+   "explanation": "Arithmetic: + - * / % **. The + operator also joins strings. Use === for strict equality (value and type); == converts types and surprises people. Logical operators: && || !.",
+   "syntax": "let a = 7 / 2;          // 3.5\nlet r = 7 % 2;          // 1\nlet same = 5 === \"5\";   // false",
+   "practical": "console.log(\"5\" + 2);\nconsole.log(\"5\" - 2);",
+   "note": "Prefer === over == to avoid type-coercion bugs.",
+   "questions": [
+    {
+     "type": "OUTPUT",
+     "prompt": "What is printed?",
+     "code": "console.log(7 / 2);",
+     "options": [],
+     "answer": "3.5",
+     "explanation": "JavaScript numbers are floating point; 7 / 2 is 3.5."
+    },
+    {
+     "type": "MCQ",
+     "prompt": "What does \"5\" + 2 produce?",
+     "code": "",
+     "options": [
+      "7",
+      "52",
+      "NaN",
+      "Error"
+     ],
+     "answer": "52",
+     "explanation": "With a string operand, + concatenates."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Use strict equality so the result is false.",
+     "code": "console.log(5 ____ \"5\");",
+     "options": [],
+     "answer": "===",
+     "explanation": "=== does not convert types, so 5 and \"5\" differ."
+    }
+   ]
+  },
+  {
+   "id": 404,
+   "language": "javascript",
+   "order": 4,
+   "title": "Conditional Statements",
+   "objectives": [
+    "Use if / else",
+    "Know falsy values",
+    "Use the ternary operator"
+   ],
+   "explanation": "if / else if / else choose branches. Falsy values are false, 0, \"\", null, undefined and NaN. The ternary operator condition ? a : b is a compact if/else expression. switch compares one value with many cases.",
+   "syntax": "if (score >= 90) {\n  console.log(\"A\");\n} else if (score >= 80) {\n  console.log(\"B\");\n} else {\n  console.log(\"Keep going\");\n}",
+   "practical": "const age = 20;\nconsole.log(age >= 18 ? \"Adult\" : \"Minor\");",
+   "note": "An empty array [] is truthy even though it has no items.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "Which value is falsy?",
+     "code": "",
+     "options": [
+      "'false'",
+      "[]",
+      "0",
+      "{}"
+     ],
+     "answer": "0",
+     "explanation": "0 is falsy; non-empty strings, arrays and objects are truthy."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Build a valid if statement.",
+     "code": "",
+     "options": [
+      "const x = 5;",
+      "if (x > 3) {",
+      "  console.log(\"big\");",
+      "}"
+     ],
+     "answer": "",
+     "explanation": "Declare, test, body, close."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "What is wrong?",
+     "code": "let x = 5;\nif (x = 3) {\n  console.log(\"three\");\n}",
+     "options": [
+      "= assigns instead of comparing; use ===",
+      "console.log is misspelled",
+      "let must be const",
+      "Braces are not allowed"
+     ],
+     "answer": "= assigns instead of comparing; use ===",
+     "explanation": "A single = assigns; it does not compare."
+    }
+   ]
+  },
+  {
+   "id": 405,
+   "language": "javascript",
+   "order": 5,
+   "title": "Loops",
+   "objectives": [
+    "Use for and while",
+    "Iterate arrays with for...of",
+    "Accumulate values"
+   ],
+   "explanation": "for loops repeat a counted number of times; while loops repeat while a condition is true. for...of iterates the values of an array. forEach is a popular alternative.",
+   "syntax": "for (let i = 0; i < 3; i++) {\n  console.log(i);\n}\n\nfor (const n of [1, 2, 3]) {\n  console.log(n);\n}",
+   "practical": "let sum = 0;\nfor (let i = 1; i <= 4; i++) {\n  sum += i;\n}\nconsole.log(sum);",
+   "note": "Use let in the loop header so each iteration gets its own i.",
+   "questions": [
+    {
+     "type": "OUTPUT",
+     "prompt": "What is printed?",
+     "code": "let sum = 0;\nfor (let i = 1; i <= 4; i++) {\n  sum += i;\n}\nconsole.log(sum);",
+     "options": [],
+     "answer": "10",
+     "explanation": "1 + 2 + 3 + 4 = 10."
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Arrange a while loop.",
+     "code": "",
+     "options": [
+      "let i = 0;",
+      "while (i < 3) {",
+      "  i++;",
+      "}"
+     ],
+     "answer": "",
+     "explanation": "Initialize, header, update, close."
+    },
+    {
+     "type": "FILL",
+     "prompt": "Iterate over the values of the array.",
+     "code": "for (const n ____ [1, 2, 3]) {",
+     "options": [],
+     "answer": "of",
+     "explanation": "for...of gives each value; for...in gives indexes."
+    }
+   ]
+  },
+  {
+   "id": 406,
+   "language": "javascript",
+   "order": 6,
+   "title": "Functions",
+   "objectives": [
+    "Declare functions",
+    "Use arrow functions",
+    "Return values"
+   ],
+   "explanation": "Functions can be declared with the function keyword or as arrow functions. Parameters receive arguments and return sends a value back. Functions are values: you can store them in variables and pass them around.",
+   "syntax": "function add(a, b) {\n  return a + b;\n}\n\nconst mul = (a, b) => a * b;",
+   "practical": "const square = (n) => n * n;\nconsole.log(square(4));",
+   "note": "A function without return gives back undefined.",
+   "questions": [
+    {
+     "type": "MCQ",
+     "prompt": "What does a function without return give back?",
+     "code": "",
+     "options": [
+      "0",
+      "null",
+      "undefined",
+      "an empty string"
+     ],
+     "answer": "undefined",
+     "explanation": "Missing return yields undefined."
+    },
+    {
+     "type": "DEBUG",
+     "prompt": "What is wrong?",
+     "code": "function add(a, b) {\n  a + b;\n}\nconsole.log(add(1, 2));",
+     "options": [
+      "Nothing is returned, so it prints undefined",
+      "add is reserved",
+      "Arrow syntax is required",
+      "Parameters need types"
+     ],
+     "answer": "Nothing is returned, so it prints undefined",
+     "explanation": "Use return a + b;"
+    },
+    {
+     "type": "ARRANGE",
+     "prompt": "Arrange the function.",
+     "code": "",
+     "options": [
+      "function twice(n) {",
+      "  return n * 2;",
+      "}"
+     ],
+     "answer": "",
+     "explanation": "Signature, body, close."
+    }
+   ]
+  }
+ ]
+}

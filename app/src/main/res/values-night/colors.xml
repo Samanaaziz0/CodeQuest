@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cq_primary">#D0BCFF</color>
+    <color name="cq_on_primary">#381E72</color>
+    <color name="cq_primary_container">#4F378B</color>
+    <color name="cq_on_primary_container">#EADDFF</color>
+    <color name="cq_secondary">#CCC2DC</color>
+    <color name="cq_background">#141218</color>
+    <color name="cq_surface">#211F26</color>
+    <color name="cq_text">#F5EFF7</color>
+    <color name="cq_text_secondary">#CAC4D0</color>
+    <color name="cq_outline">#938F99</color>
+    <color name="cq_gradient_start">#4F378B</color>
+    <color name="cq_gradient_end">#6750A4</color>
+    <color name="cq_code_bg">#2B2930</color>
+    <color name="cq_locked">#6B6B6B</color>
+</resources>

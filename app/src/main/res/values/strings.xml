@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CodeQuest</string>
+    <string name="tagline">Level Up Your Coding Skills!</string>
+    <!-- Paste your OAuth *Web* client ID here (see FIREBASE_SETUP.md). Needed for Google Sign-In. -->
+    <string name="codequest_web_client_id" translatable="false">YOUR_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+    <string name="reminder_text">Your coding adventure is waiting! Complete today\'s lesson and keep your streak alive.</string>
+</resources>

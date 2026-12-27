@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cq_primary">#6750A4</color>
+    <color name="cq_on_primary">#FFFFFF</color>
+    <color name="cq_primary_container">#EADDFF</color>
+    <color name="cq_on_primary_container">#21005D</color>
+    <color name="cq_secondary">#625B71</color>
+    <color name="cq_background">#F8F6FF</color>
+    <color name="cq_surface">#FFFFFF</color>
+    <color name="cq_text">#1C1B1F</color>
+    <color name="cq_text_secondary">#49454F</color>
+    <color name="cq_accent">#00BFA6</color>
+    <color name="cq_success">#2EAD65</color>
+    <color name="cq_error">#D94848</color>
+    <color name="cq_outline">#79747E</color>
+    <color name="cq_gradient_start">#6750A4</color>
+    <color name="cq_gradient_end">#8E6CD8</color>
+    <color name="cq_code_bg">#EFEAF7</color>
+    <color name="cq_locked">#9E9E9E</color>
+    <color name="ic_launcher_background">#6750A4</color>
+</resources>

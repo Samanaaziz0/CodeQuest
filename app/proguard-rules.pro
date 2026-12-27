@@ -1,0 +1,3 @@
+-keep class com.codequest.app.data.remote.** { *; }
+-keep class com.codequest.app.models.CurriculumJson** { *; }
+-keepattributes Signature, *Annotation*

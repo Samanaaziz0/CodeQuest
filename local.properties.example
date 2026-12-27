@@ -1,0 +1,8 @@
+# Copy these lines into local.properties (which is git-ignored). NEVER commit real keys.
+# sdk.dir is added automatically by Android Studio.
+JUDGE0_BASE_URL=https://ce.judge0.com/
+# Leave blank for an open/self-hosted instance. For RapidAPI use the values below.
+JUDGE0_API_KEY=
+JUDGE0_KEY_HEADER=X-RapidAPI-Key
+JUDGE0_HOST_HEADER=X-RapidAPI-Host
+JUDGE0_HOST=judge0-ce.p.rapidapi.com
