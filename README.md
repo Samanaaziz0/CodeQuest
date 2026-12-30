@@ -80,10 +80,9 @@ flowchart LR
 - Device or emulator running **Android 8.0+ (API 26)**. Use an image with Google Play for Google Sign-In.
 
 ### Run it
-1. **Extract the ZIP into a fresh, empty folder.** Do not extract over an older project.
-2. **File → Open** and choose the inner `CodeQuest` folder (the one containing `settings.gradle`).
-3. Wait for Gradle sync (it downloads Gradle 8.7 automatically), then press ▶ **Run**.
-4. No Firebase yet? Tap **Continue as guest (local only)** on the sign-in screen.
+1. **File → Open** and choose the inner `CodeQuest` folder (the one containing `settings.gradle`).
+2. Wait for Gradle sync (it downloads Gradle 8.7 automatically), then press ▶ **Run**.
+3. No Firebase yet? Tap **Continue as guest (local only)** on the sign-in screen.
 
 > `gradlew` and `gradle-wrapper.jar` are not included; Android Studio uses `gradle/wrapper/gradle-wrapper.properties` directly.
 
